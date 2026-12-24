@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Postcard For You Baby ly ♡</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: Georgia, serif;
+            color: #633d49;
+            background:
+                radial-gradient(ellipse at 20% 20%, #f7b6a8, transparent 45%),
+                radial-gradient(ellipse at 85% 30%, #aaa0c9, transparent 50%),
+                linear-gradient(135deg, #625d87, #c18ca8, #f1b8ad);
+            background-attachment: fixed;
+            padding: 35px 20px;
+        }
+
+        header {
+            text-align: center;
+            color: #fff0ed;
+            margin-bottom: 45px;
+        }
+
+        header h1 {
+            font-size: clamp(25px, 4vw, 42px);
+            font-weight: normal;
+            font-style: italic;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-style: italic;
+            font-size: 17px;
+        }
+
+        .container {
+            max-width: 1250px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 45px;
+            align-items: center;
+        }
+
+        /* POSTCARD */
+
+        .postcard {
+            position: relative;
+            background: #f9ded8;
+            padding: 35px;
+            min-height: 430px;
+            border: 7px dashed #e99eaa;
+            border-radius: 8px;
+            box-shadow: 0 15px 35px #392b4b55;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .stamp {
+            position: absolute;
+            top: 18px;
+            left: 18px;
+            font-size: 35px;
+            border: 2px dotted #c98a8d;
+            padding: 8px;
+        }
+
+        .postcard h2 {
+            font-size: clamp(45px, 6vw, 75px);
+            font-style: italic;
+            font-weight: normal;
+            color: #874b58;
+            margin: 35px 0 20px;
+        }
+
+        .postcard .subtitle {
+            font-size: 19px;
+            font-style: italic;
+        }
+
+        .open-btn {
+            margin: 25px auto 0;
+            background: #d98291;
+            border: none;
+            color: white;
+            border-radius: 30px;
+            padding: 15px 30px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .open-btn:hover {
+            background: #bd687c;
+            transform: scale(1.06);
+        }
+
+        .roses {
+            font-size: 45px;
+            margin-top: 20px;
+        }
+
+        /* LETTER */
+
+        .letter {
+            background: #fff0e9;
+            border-radius: 15px;
+            padding: 35px;
+            min-height: 430px;
+            box-shadow: 0 15px 35px #392b4b55;
+            border-top: 25px solid #df9da6;
+            position: relative;
+
+            opacity: 0;
+            transform: translateY(20px);
+            pointer-events: none;
+            transition: 0.7s ease;
+            display: none;
+        }
+
+        .letter.show {
+            display: block;
+            animation: openLetter 0.7s forwards;
+        }
+
+        @keyframes openLetter {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+                pointer-events: auto;
+            }
+        }
+
+        .letter h2 {
+            font-size: 35px;
+            font-style: italic;
+            font-weight: normal;
+            margin-top: 5px;
+            color: #754653;
+        }
+
+        .letter-content {
+            max-height: 430px;
+            overflow-y: auto;
+            padding-right: 12px;
+        }
+
+        .letter-content p {
+            font-size: 17px;
+            line-height: 1.9;
+            color: #513b3b;
+            text-align: left;
+        }
+
+        .signature {
+            text-align: right;
+            font-size: 24px;
+            font-style: italic;
+            margin-top: 25px;
+        }
+
+        /* MUSIC PLAYER */
+
+        .music {
+            max-width: 520px;
+            margin: 45px auto 0;
+            padding: 18px 25px;
+            border-radius: 50px;
+            background: #ffffff33;
+            border: 1px solid #ffffff66;
+            color: white;
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            backdrop-filter: blur(10px);
+        }
+
+        .music-icon {
+            font-size: 28px;
+        }
+
+        .music small {
+            opacity: 0.8;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 35px;
+            color: #fff0ed;
+            font-style: italic;
+            font-size: 21px;
+        }
+
+        @media(max-width: 750px) {
+            body {
+                padding: 25px 15px;
+            }
+
+            header {
+                margin-bottom: 30px;
+            }
+
+            .container {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+
+            .postcard {
+                min-height: 350px;
+                padding: 25px;
+            }
+
+            .letter {
+                padding: 25px;
+            }
+
+            .letter-content p {
+                font-size: 16px;
+            }
+
+            .music {
+                margin-top: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>A little postcard for you ♡</h1>
+
+    </header>
+
+    <main class="container">
+
+        <!-- FRONT POSTCARD -->
+
+        <section class="postcard">
+
+            <div class="stamp">🍀</div>
+
+            <h2>For Baby lyy ♡</h2>
+
+            <p class="subtitle">
+                Click below to open your letter 🙆
+            </p>
+
+            <div class="roses">🌹 🌸 🌹</div>
+
+            <button class="open-btn" onclick="openLetter()">
+                Open your letter 💌
+            </button>
+
+        </section>
+
+        <!-- LOVE LETTER -->
+
+        <section class="letter" id="letter">
+
+            <h2> To My Baby lyy ♡</h2>
+
+            <div class="letter-content">
+
+                <p>
+                    I don’t know how to say goodbye to someone I never really got to call
+                    mine :))
+
+                </p>
+
+                <p>
+                    I won’t pretend that letting go is easy. A part of me will always wonder
+                    what would’ve happene if we had met at a better time, when life was less
+                    complicated and our hearts were in the right places.But I don’t want to turn
+                    something beautiful into something painful just because we couldn’t make it
+                    work.
+                </p>
+
+                <p>
+                    And I want you to know that, despite how things turned out, I’m genuinely
+                    glad I got to know you pr bel ou ly <3. Trust me even though we never had a proper label, what I
+                        felt was real to me pr nor. </p>
+
+                        <p>
+                            And there's one more thing I want you to know: I'll never regret meeting
+                            you nor , even if we were never meant to stay in each other's lives. If I
+                            had to go back and live it all over again, I'd still choose to meet you
+                            nor baby ly.
+                        </p>
+
+                        <p>
+                            Thank you for everything, for every little moment, every conversation, every
+                            laugh, and every memory🫶🏻 It's sad that we found something beautiful but
+                            couldn't find the right time to keep it.
+                        </p>
+
+                        <p>
+                            Take care of yourself, okay?
+                            In another version of this world, I hope we don't have to let each other
+                            go.In another lifetime, maybe. ♡
+                        </p>
+
+            </div>
+
+            <div class="signature">
+                Your Biggest Fan, ♡
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- MUSIC PLAYER DISPLAY -->
+
+    <div class="music">
+        <div class="music-icon">💗</div>
+
+        <div>
+            <strong>Who Knows</strong><br>
+            <small>Daniel Caesar</small>
+        </div>
+
+        <audio id="backgroundMusic" controls>
+            <source src="./music/song.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <footer>
+        Thank you for everything baby ♡
+    </footer>
+
+    <script>
+
+        async function openLetter() {
+            const letter = document.getElementById("letter");
+
+            letter.classList.add("show");
+
+            letter.scrollIntoView({
+                behavior: "smooth",
+                block: "center"
+            });
+
+            const music = document.getElementById("backgroundMusic");
+
+            try {
+                await music.play();
+            } catch (error) {
+                console.log("Music could not start:", error);
+            }
+        }
+
+    </script>
+
+</body>
+
+</html>
